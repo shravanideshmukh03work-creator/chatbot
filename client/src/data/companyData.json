@@ -1,0 +1,39 @@
+{
+  "branchMapping": {
+    "CODING / SOFTWARE": {
+      "branches": ["CSE", "IT"],
+      "focus": ["AI", "Data Science", "Software Dev"]
+    },
+    "ROBOTICS / HARDWARE": {
+      "branches": ["Mechanical", "Robotics", "Mechatronics"],
+      "focus": ["Hardware", "Robotics", "Automation"]
+    },
+    "AI / DATA": {
+      "branches": ["CSE", "AI & DS", "IT"],
+      "focus": ["Machine Learning", "Data Science", "AI"]
+    },
+    "MANAGEMENT / OPERATIONS": {
+      "branches": ["IT", "CSE", "Industrial"],
+      "focus": ["IT Management", "Business Ops"]
+    },
+    "UI/UX DESIGN": {
+      "branches": ["IT", "CSE", "Mechanical (Design tools)"],
+      "focus": ["Product Design", "UI/UX"]
+    }
+  },
+  "marksMapping": [
+    { "minMarks": 90, "branches": ["CSE", "AI/ML", "Data Science"] },
+    { "minMarks": 80, "branches": ["IT", "ECE"] },
+    { "minMarks": 70, "branches": ["Mechanical", "Electrical"] },
+    { "minMarks": 60, "branches": ["Civil", "Production"] }
+  ],
+  "skillsToCompanies": {
+    "react": { "domain": "SOFTWARE / WEB", "companies": [ { "name": "Infosys", "role": "Frontend Developer" }, { "name": "Accenture", "role": "Full Stack Associate" }, { "name": "TCS", "role": "React Developer" } ] },
+    "java": { "domain": "SOFTWARE / WEB", "companies": [ { "name": "Wipro", "role": "Backend Developer" }, { "name": "Capgemini", "role": "Java Developer" } ] },
+    "c++": { "domain": "SOFTWARE / WEB", "companies": [ { "name": "Google", "role": "Systems Engineer" }, { "name": "Microsoft", "role": "Product Engineer" } ] },
+    "python": { "domain": "AI / DATA", "companies": [ { "name": "Google", "role": "AI Engineer" }, { "name": "Microsoft", "role": "Data Scientist" }, { "name": "Amazon", "role": "Machine Learning Engineer" } ] },
+    "ai/ml": { "domain": "AI / DATA", "companies": [ { "name": "NVIDIA", "role": "Deep Learning Engineer" }, { "name": "OpenAI", "role": "Research Scientist" }, { "name": "Meta", "role": "AI Researcher" } ] },
+    "iot": { "domain": "IOT / EMBEDDED", "companies": [ { "name": "Intel", "role": "Embedded Engineer" }, { "name": "Qualcomm", "role": "Hardware Developer" }, { "name": "Bosch", "role": "IoT Specialist" } ] },
+    "autocad": { "domain": "MECHANICAL / DESIGN", "companies": [ { "name": "Tata Motors", "role": "Design Engineer" }, { "name": "Mahindra", "role": "Production Engineer" }, { "name": "L&T", "role": "Structural Designer" } ] }
+  }
+}

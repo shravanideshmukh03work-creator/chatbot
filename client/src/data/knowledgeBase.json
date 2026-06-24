@@ -1,0 +1,24 @@
+{
+  "fees": {
+    "btech": "B.Tech Fees: ₹75,000 per semester for all branches (CSE, IT, ECE, Mechanical, Civil).",
+    "mtech": "M.Tech Fees: ₹80,000 per semester for Computer Science and ₹75,000 for Thermal Engineering.",
+    "hostel": "Hostel Fees: ₹50,000 per year including mess charges and accommodation.",
+    "scholarship": "Scholarships: Merit-based scholarships (up to 50% off) for students with 90%+ marks. Govt. schemes available for SC/ST/OBC."
+  },
+  "admission": {
+    "process": "Admission Process: 1. Online Registration 2. Application Form 3. Document Upload 4. Verification 5. Fee Payment.",
+    "eligibility": "Eligibility: UG (B.Tech) - 10+2 with PCM (min 50%). PG (M.Tech) - B.E/B.Tech in relevant field (min 55%).",
+    "exams": "Entrance Exams: JEE Main/CET for B.Tech, GATE for M.Tech, and Ph.D. Entrance Test for doctoral programs."
+  },
+  "documents": {
+    "ug": "UG Documents: 10th & 12th Marksheets, TC, Migration, Entrance Scorecard, Aadhar, Photos.",
+    "pg": "PG Documents: Graduation Degree, Sem-wise Marksheets, GATE Scorecard, TC, Migration, Aadhar."
+  },
+  "courses": {
+    "cse": "CSE (Computer Science): Focuses on AI, ML, Data Science, and Software Development. Intake: 180 seats.",
+    "it": "IT (Information Technology): Covers Web Tech, Cloud Computing, and Cybersecurity. Intake: 120 seats.",
+    "ece": "ECE (Electronics): Deals with Embedded Systems, VLSI, and Communication. Intake: 60 seats.",
+    "mechanical": "Mechanical: Focuses on CAD/CAM, Robotics, and Thermal Engineering. Intake: 60 seats.",
+    "civil": "Civil: Covers Structural Engineering, Surveying, and Smart City Planning. Intake: 60 seats."
+  }
+}
